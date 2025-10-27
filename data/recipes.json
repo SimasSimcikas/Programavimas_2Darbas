@@ -1,0 +1,73 @@
+{
+  "categories": [
+    {
+      "id": 1,
+      "name": "Salotos",
+      "recipes": [
+        {
+          "id": 101,
+          "title": "Gaivios daržovių salotos",
+          "ingredients": [
+            "1 agurkas",
+            "2 pomidorai",
+            "1/2 raudono svogūno",
+            "alyvuogių aliejus",
+            "druska ir pipirai"
+          ],
+          "instructions": "Supjaustykite daržoves, sumaišykite dubenyje, pagardinkite alyvuogių aliejumi, druska ir pipirais."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Sumuštiniai",
+      "recipes": [
+        {
+          "id": 201,
+          "title": "Klasikinis kiaušinio sumuštinis",
+          "ingredients": [
+            "2 riekelės duonos",
+            "1 virtas kiaušinis",
+            "1 šaukštas majonezo",
+            "salotų lapas"
+          ],
+          "instructions": "Virtą kiaušinį sutrinkite su majonezu, užtepkite ant duonos ir pridėkite salotų lapą."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Kepsniai",
+      "recipes": [
+        {
+          "id": 301,
+          "title": "Vištienos kepsnys su prieskoniais",
+          "ingredients": [
+            "1 vištienos krūtinėlė",
+            "druska, pipirai, paprika",
+            "aliejaus kepimui"
+          ],
+          "instructions": "Vištieną pabarstykite prieskoniais, kepkite keptuvėje iki auksinės spalvos iš abiejų pusių."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Daržovių patiekalai",
+      "recipes": [
+        {
+          "id": 401,
+          "title": "Troškintos daržovės su ryžiais",
+          "ingredients": [
+            "1 morka",
+            "1 cukinija",
+            "1 paprika",
+            "100 g virtų ryžių",
+            "aliejaus troškinimui"
+          ],
+          "instructions": "Supjaustykite daržoves, patroškinkite keptuvėje ir sumaišykite su virtais ryžiais."
+        }
+      ]
+    }
+  ]
+}
